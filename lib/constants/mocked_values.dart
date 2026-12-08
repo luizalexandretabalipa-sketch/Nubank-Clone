@@ -5,5 +5,5 @@ abstract class MockedValues {
   static const String saved = '240650,02';
   static const String invoice = '78065,72';
   static const String loan = '100.000,00';
-  static const String income = '0,20';
+  static const String income = '1936,20';
 }
