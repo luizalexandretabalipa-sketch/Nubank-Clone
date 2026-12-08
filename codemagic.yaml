@@ -19,7 +19,7 @@ workflows:
           find . -name "Podfile" -execdir pod install \;
 
       - name: Build iOS without signing
-        script: flutter build ios --debug --no-codesign
+  script: flutter build ios --release --no-codesign
 
     artifacts:
       - build/ios/iphoneos/**/*.app
