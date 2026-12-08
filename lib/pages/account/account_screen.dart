@@ -169,22 +169,22 @@ class AccountScreen extends StatelessWidget {
               'HIPERBOM PRODUTOS NATURAIS',
               MdiIcons.cubeSend,
             ),
-            const HistoricCard2(
+             HistoricCard2(
               'Transferência Recebida',
               'Ponto Central Distribuidora de Alimentos Ltda.',
               MdiIcons.packageDown,
             ),
-            const HistoricCard3(
+             HistoricCard3(
               'Transferência enviada',
               'João Vitor Grecco',
               MdiIcons.cubeSend,
             ),
-            const HistoricCard4(
+             HistoricCard4(
               'Transferência enviada',
               'Horizonte Azul Comércio e Serviços Ltda.',
               MdiIcons.cubeSend,
             ),
-            const HistoricCard5(
+             HistoricCard5(
               'Transferência Recebida',
               'Ponto Central Distribuidora de Alimentos Ltda.',
               MdiIcons.packageDown,
