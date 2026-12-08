@@ -1,7 +1,7 @@
 
 workflows:
   ios-demo:
-    name: iOS Demo - Build
+    name: iOS Demo - Release
     max_build_duration: 120
     instance_type: mac_mini_m2
 
@@ -16,12 +16,12 @@ workflows:
 
       - name: Install CocoaPods dependencies
         script: |
-          find . -name "Podfile" -execdir pod install \;
+          cd ios
+          pod install
 
-      - name: Build iOS without signing
-  script: flutter build ios --release --no-codesign
+      - name: Build iOS Release without signing
+        script: flutter build ios --release --no-codesign
 
     artifacts:
-      - build/ios/iphoneos/**/*.app
+      - build/ios/iphoneos/Runner.app
       - /tmp/xcodebuild_logs/*.log
-
