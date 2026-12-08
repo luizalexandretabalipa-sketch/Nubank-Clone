@@ -7,7 +7,7 @@ workflows:
 
     environment:
       flutter: stable
-      xcode: latest
+      xcode: 27.0
       cocoapods: default
 
     scripts:
