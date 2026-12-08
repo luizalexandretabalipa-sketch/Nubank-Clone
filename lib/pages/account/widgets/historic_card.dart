@@ -68,7 +68,7 @@ class HistoricCard extends StatelessWidget {
                       ),
                       const SizedBox(height: 5),
                       Text(
-                        r'R$ 30,00',
+                        r'R$ 30.000,00',
                         style: Theme.of(context).textTheme.titleSmall,
                       ),
                       const SizedBox(height: 5),
