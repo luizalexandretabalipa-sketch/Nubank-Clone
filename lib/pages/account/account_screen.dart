@@ -166,18 +166,28 @@ class AccountScreen extends StatelessWidget {
             const SizedBox(height: 30),
             const HistoricCard(
               'Transferência enviada',
-              'Ricardo Dalarme de Oliveira Filho',
+              'HIPERBOM PRODUTOS NATURAIS',
               MdiIcons.cubeSend,
             ),
-            const HistoricCard(
+            const HistoricCard2(
+              'Transferência Recebida',
+              'Ponto Central Distribuidora de Alimentos Ltda.',
+              MdiIcons.packageDown,
+            ),
+            const HistoricCard3(
               'Transferência enviada',
-              'Ricardo Dalarme',
+              'João Vitor Grecco',
               MdiIcons.cubeSend,
             ),
-            const HistoricCard(
+            const HistoricCard4(
               'Transferência enviada',
-              'Ricardo Dalarme',
+              'Horizonte Azul Comércio e Serviços Ltda.',
               MdiIcons.cubeSend,
+            ),
+            const HistoricCard5(
+              'Transferência Recebida',
+              'Ponto Central Distribuidora de Alimentos Ltda.',
+              MdiIcons.packageDown,
             ),
           ],
         ),
