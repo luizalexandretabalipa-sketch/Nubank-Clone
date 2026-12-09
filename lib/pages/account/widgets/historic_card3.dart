@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:nubank_clone/constants/app_colors.dart';
 
-class HistoricCard extends StatelessWidget {
+class HistoricCard3 extends StatelessWidget {
   final String title;
   final String subTitle;
   final IconData icon;
   final VoidCallback? onTap;
 
-  const HistoricCard(
+  const HistoricCard3(
     this.title,
     this.subTitle,
     this.icon, {
